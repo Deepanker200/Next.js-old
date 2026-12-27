@@ -50,7 +50,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <Link href="/server-component">Server Component</Link>
           <Link href="/dynamic">Dynamic Page</Link>
         </nav>
+
         {children}
+        
         <footer style={{ padding: 12, background: "#f5f5f5" }}>My Footer</footer>
       </body>
     </html>
